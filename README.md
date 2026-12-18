@@ -1,2 +1,13 @@
-# Lazy-Realty-623
-Illinois real estate learning companion — simple examples, listening, and interactive adventures.
+# Lazy Realty 623 — Illinois, v0.4
+Independent personal learning app. No account, external service, or upload of private recordings. This is a separate update, preserving versions 0.1 and 0.2 and leaving Realty 1028 untouched.
+- 105 original concept cards (72 retained, 33 new), including excerpts from the old glossary and 11 additional screen recordings.
+- 34 fictional real-life adventures: choose the outcome or ask the app to explain it. No required score.
+- Surprise Me presents an unexplored adventure first. Story listening automatically plays the prompt, answer, and explanation through the device's available speech synthesis voice. It may not work in the background or from a locked iPhone screen.
+- Existing five-concept sessions, continuous concept read-aloud, quick games, math, progress, themes, and private device video library retained.
+- The recordings are not included or publicized. Import your originals from Files. We sampled visible pages from all eleven additional videos; not a complete transcription and audio was not reviewed. Original explanations are not a reproduction of the course and are not approved pre-license instruction.
+- Official references are inside the app. Illinois and federal legal or lending requirements may change; check current sources before relying on them. Examples use fictional amounts and circumstances.
+## Make it simpler
+Every adventure offers "I still don’t get it — make it simpler." It stays on the same idea, reduces complexity, adds everyday analogies, then offers simple examples using varied names, situations and numbers. There is no press limit. The app uses a fixed, vetted bank of 34 templates with variable combinations; examples may eventually repeat, not an open-ended AI service. Confirmation is explicit via "I get it! Next adventure"; skipping or asking to simplify does not mark it understood. Original concepts and progress are retained.
+The last recording was a screen scroll through a 155-page real estate math guide. Added eight original math adventures inspired by sampled pages: earnest money, commission splits, tax proration, loan amount, loan payoff, seller net, reverse percentage and daily interest. Examples are hypothetical arithmetic, not advice or exact closing statements. No original pages or media are redistributed.
+## Run
+Extract the folder. Inside it run `python3 -m http.server 8080` and open http://localhost:8080. For iPhone, deploy these files to an HTTPS host/repository, then open in Safari and Add to Home Screen. GitHub Pages deployment uses the main branch root. Offline app shell is cached after first visit; device data and recording copies can be erased by browser storage management, so retain original recordings. The v0.1 local progress key is retained when served on the same origin.

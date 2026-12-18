@@ -1,0 +1,25 @@
+{
+  "name": "Lazy Realty 623",
+  "short_name": "Lazy Realty 623",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1c1a",
+  "theme_color": "#102b28",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "description": "Illinois real estate learning, your way.",
+  "id": "./"
+}
